@@ -1,0 +1,1 @@
+In this repo you will find the code in MDL language for an event-driven dedicated GUI dialog concerning Tree-shape CAD Modeling on the reality modeling platform Bentley’s LumenRT built on NVIDIA’s Omniverse. It accepts various characteristics as parameters (e.g., Tree width, Height) and enjoy online AI efficiency and functionality.
